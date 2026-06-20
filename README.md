@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+My name is <em>Priyanshu</em> . I am currently pursuing my B.Tech in CSE.
+
+I m exploring my paths in developing business solutions using machine learning and deep learning
+Wandering from one branch to another to find what suits me best.
+
 <!--
 **HackStreetWIz/HackStreetWIz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
